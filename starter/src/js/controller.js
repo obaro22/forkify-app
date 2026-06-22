@@ -127,6 +127,10 @@ const controlRecipe = async function (newRecipe) {
   }
 };
 
+const newFeature = function () {
+  console.log('Welcome to the application!');
+};
+
 // window.addEventListener('hashchange');
 const init = function () {
   bookmarksView.addHandlerRender(controlBookmarks);
